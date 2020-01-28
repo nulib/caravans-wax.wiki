@@ -21,17 +21,24 @@ C.	Folder Structure
 1.	Create folder called _i18n and add a sub-folder for each language plus a unique yaml file for each language
 
 i.	/_i18n/en.yml
+
 ii.	/_i18n/ar.yml
+
 iii.	/_i18n/fr.yml
+
 iv.	/_i18n/en/page/about.md
+
 v.	/_i18n/ar/page/about.md
+
 vi.	/_i18n/fr/page/about.md
 
 D.	Adding Pages
 1.	 Create a template page for each page of the website that needs to be translated
 
 i.	This page doesn’t need to have any content, it is just a placeholder for the plugin to read
+
 ii.	Keep the yaml front matter and add the line {% translate_file pages/about.md %}, the last part changes depending on where you are keeping the translated file in the _i18n folder
+
 iii.	For each language, you will need a mirror page with the actual content
 
 1.	These files can’t have headers, will not work if you keep the headers

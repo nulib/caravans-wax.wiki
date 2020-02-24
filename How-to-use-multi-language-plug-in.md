@@ -2,9 +2,14 @@ A.	Using the Correct Branch of the Plugin
 1.	Go to https://github.com/kurtsson/jekyll-multiple-languages-plugin
 2.	Install this plugin as a Git Submodule
 
-i.	`$ git submodule add git://github.com/screeninteraction/jekyll-multiple-languages-plugin.git _plugins/multiple-languages`
+i.	
+
+`$ git submodule add git://github.com/screeninteraction/jekyll-multiple-languages-plugin.git _plugins/multiple-languages`
+
 `$ git submodule update`
+
 `$ cd _plugins/multiple-languages`
+
 `$ git pull origin master`
 
 ii.	`$ git checkout -b update-depencency-requirements`
